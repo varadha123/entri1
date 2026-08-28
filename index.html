@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 15px 0;
+        }
+
+        nav {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #00bcd4;
+        }
+
+        .hero {
+            background: #00bcd4;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        section {
+            width: 90%;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>Portfolio</h1>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Hello, I'm John Doe</h2>
+    <p>Web Developer | Data Analyst | Programmer</p>
+</div>
+
+<section id="about" class="about">
+    <h2>About</h2>
+    <p>
+        This is a sample portfolio website created using only HTML and CSS.
+        It showcases skills, projects, and contact information in a clean layout.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="box">HTML</div>
+        <div class="box">CSS</div>
+        <div class="box">Python</div>
+        <div class="box">SQL</div>
+        <div class="box">Data Analysis</div>
+        <div class="box">Machine Learning</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="box">
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio using HTML & CSS.</p>
+        </div>
+        <div class="box">
+            <h3>Data Analysis Project</h3>
+            <p>Exploratory data analysis on sample datasets.</p>
+        </div>
+        <div class="box">
+            <h3>Web Scraping</h3>
+            <p>Collected data from websites using Python.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: example@email.com</p>
+    <p>GitHub: github.com/username</p>
+    <p>LinkedIn: linkedin.com/in/username</p>
+</section>
+
+<footer>
+    <p>© 2026 Portfolio Website</p>
+</footer>
+
+</body>
+</html>
